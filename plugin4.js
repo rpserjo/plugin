@@ -17,6 +17,9 @@
   window.Lampa.Utils.countDays = function() {
     return 1;
   };
+  window.Lampa.Account.hasPremium = function() {
+    return 1;
+  };
   console.log('Lampa check', 'Zero', Lampa.Storage.get('account_user'), window.Lampa.Storage.get('account_user'));
   console.log('Lampa check', 'First', Lampa.Utils.countDays(), window.Lampa.Utils.countDays());
   console.log('Lampa check', 'Second', Lampa.Account.hasPremium(), Lampa.Storage.get('account_user'), Lampa.Utils.countDays());
