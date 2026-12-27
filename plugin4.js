@@ -7,9 +7,9 @@
         premium: 100
       }
     };
-    Lampa.Storage.set('account_user', account);
+    Lampa.Storage.set('account_user', JSON.stringify(account));
     account.user.id = 2;
-    window.Lampa.Storage.set('account_user', account);
+    window.Lampa.Storage.set('account_user', JSON.stringify(account));
   }
   Lampa.Utils.countDays = function() {
     return 1;
